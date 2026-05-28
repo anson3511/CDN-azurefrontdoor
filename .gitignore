@@ -1,0 +1,46 @@
+# Terraform state files
+
+*.tfstate
+*.tfstate.*
+
+# Terraform plan files
+
+*.tfplan
+
+# Terraform variable files
+
+*.tfvars
+*.tfvars.json
+
+# Terraform override files
+
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform lock info
+
+.terraform.lock.hcl
+
+# Terraform provider plugins
+
+.terraform/
+
+# Crash logs
+
+crash.log
+
+# Sensitive files
+
+*.pem
+*.key
+
+# Visual Studio Code settings
+
+.vscode/
+
+# OS files
+
+.DS_Store
+Thumbs.db
