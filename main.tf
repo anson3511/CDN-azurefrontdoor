@@ -25,6 +25,10 @@ resource "azurerm_storage_blob" "html" {
   type                   = "Block"
   source                 = "index.html"
   content_type           = "text/html"
+
+  depends_on = [
+    azurerm_storage_account_static_website.static_website
+  ]
 }
 
 resource "azurerm_cdn_frontdoor_profile" "fd_profile" {
